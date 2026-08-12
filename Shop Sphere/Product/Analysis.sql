@@ -232,7 +232,7 @@ FROM
 FROM order_items
 GROUP BY product_id) AS t
 ORDER BY total_sales DESC
-LIMIT 1;
+LIMIT 1);
 
 
 -- Find customers who ordered laptops.
